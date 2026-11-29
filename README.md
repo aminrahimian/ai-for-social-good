@@ -48,11 +48,11 @@ These connections are developed through coding activities, assigned readings, an
 
 ### Frameworks for Human–AI Problem Solving
 
-Two complementary frameworks connect the work in each notebook to the decisions in an analytics project.
+Two complementary frameworks guide how students reason through problems and collaborate with AI throughout the tutorials.
 
 George Pólya’s [*How to Solve It: A New Aspect of Mathematical Method*](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it) provides the problem-solving framework used throughout these tutorials: **Understand the Problem → Devise a Plan → Carry Out the Plan → Look Back**. We use this structure to make AI a collaborator in developing and testing ideas throughout the problem-solving process. The four colored gears mark these stages throughout the notebooks, and students return to earlier stages when new evidence changes their understanding or calls for a revised plan.
 
-The [INFORMS Analytics Framework (IAF)](https://www.informs.org/Professional-Development/INFORMS-Analytics-Framework) helps students connect the technical methods they learn throughout the course to the broader analytics process. Its seven domains span problem framing through deployment and ongoing evaluation, helping students consider how their analytical choices relate to the original need. The tutorials draw on relevant domains to guide this reasoning. In the social-good context, the IAF’s term *business problem* refers to the community or organizational need and the decision the analysis is intended to inform.
+The [*INFORMS Analytics Framework (IAF)*](https://www.informs.org/Professional-Development/INFORMS-Analytics-Framework) helps students connect the technical methods they learn throughout the course to the broader analytics process. Its seven domains span problem framing through deployment and ongoing evaluation, helping students consider how their analytical choices relate to the original need. The tutorials draw on relevant domains to guide this reasoning. In the social-good context, the IAF’s term *business problem* refers to the community or organizational need and the decision the analysis is intended to inform.
 
 <p align="center">
   <a href="Tutorials/Tutorial%200%20-%20Human-AI%20Problem%20Solving%20with%20Claude/tutorial-icons/polya_gears.png"><img src="Tutorials/Tutorial%200%20-%20Human-AI%20Problem%20Solving%20with%20Claude/tutorial-icons/polya_gears.png" alt="Pólya’s four interlocking gears: Understand the Problem, Devise a Plan, Carry Out the Plan, and Look Back." width="380" height="379"></a>
