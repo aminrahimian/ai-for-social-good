@@ -29,7 +29,7 @@ These connections are developed through coding activities, assigned readings, an
 | Tutorial | Technical focus | Social-good connection |
 |---|---|---|
 | **0** | Human–AI problem solving | Human-centered problem scoping, stakeholder knowledge, alternatives to AI, and learning from unintended consequences after deployment. |
-| **0 Part 2** | Agentic workflows and GitHub | Responsible AI-assisted development for social-good projects: limited permissions, documented and tested changes, protection of sensitive information, and human review and approval. |
+| **0&nbsp;Part&nbsp;2** | Agentic workflows and GitHub | Responsible AI-assisted development for social-good projects: limited permissions, documented and tested changes, protection of sensitive information, and human review and approval. |
 | **1** | Data wrangling and exploratory data analysis | Trustworthy civic/public-interest data: context, representation, missingness, limits of anonymization, data literacy, and community knowledge before modeling. |
 | **2** | Linear and multiple regression | Regression for health, housing, or resource questions while separating model fit from fairness, causality, and policy acceptability. |
 | **3** | Model selection and regularization\* | Compare group prediction errors before and after feature selection. Discuss privacy, proxy variables, and how decisions based on a model can influence future data. |
