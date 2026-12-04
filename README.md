@@ -50,7 +50,7 @@ These connections are developed through coding activities, assigned readings, an
 
 Two complementary frameworks guide how students reason through problems and collaborate with AI throughout the tutorials.
 
-George Pólya’s [*How to Solve It: A New Aspect of Mathematical Method*](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it) provides the problem-solving framework used throughout these tutorials: **Understand the Problem → Devise a Plan → Carry Out the Plan → Look Back**. We use this structure to make AI a collaborator in developing and testing ideas throughout the problem-solving process. The four colored gears mark these stages throughout the notebooks, and students return to earlier stages when new evidence changes their understanding or calls for a revised plan.
+George Pólya’s [*How to Solve It: A New Aspect of Mathematical Method*](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it) provides the problem-solving framework used throughout these tutorials: **Understand the Problem → Devise a Plan → Carry Out the Plan → Look Back**. We use this structure to make AI a collaborator in developing and testing ideas throughout the problem-solving process. The four colored gears mark these stages throughout the tutorials, and students return to earlier stages when new evidence changes their understanding or calls for a revised plan.
 
 The [*INFORMS Analytics Framework (IAF)*](https://www.informs.org/Professional-Development/INFORMS-Analytics-Framework) helps students connect the technical methods they learn throughout the course to the broader analytics process. Its seven domains span problem framing through deployment and ongoing evaluation, helping students consider how their analytical choices relate to the original need. The tutorials draw on relevant domains to guide this reasoning. In the social-good context, the IAF’s term *business problem* refers to the community or organizational need and the decision the analysis is intended to inform.
 
@@ -65,7 +65,7 @@ Questions guide how students work with AI throughout these tutorials. Pólya’s
 
 ## What each tutorial includes
 
-The notebooks combine:
+The tutorials combine:
 
 - **Learning objectives and assigned reading** that introduce the method and its social-good context.
 - **Theory** connected to the code.
@@ -80,7 +80,7 @@ The notebooks combine:
 
 **Level 1 is the required core. Level 2 provides optional extensions** that build on that foundation. The [tutorial guide](#tutorial-guide) identifies the work at each level.
 
-Consult each notebook’s **Assigned Reading** section for required readings and any optional references or review of earlier material. Students can follow the core sequence without completing earlier optional activities. For example, Tutorial 3 assigns cross-validation even if students skipped Tutorial 2’s optional activity.
+Consult each tutorial’s **Assigned Reading** section for required readings and any optional references or review of earlier material. Students can follow the core sequence without completing earlier optional activities. For example, Tutorial 3 assigns cross-validation even if students skipped Tutorial 2’s optional activity.
 
 ---
 
@@ -239,7 +239,7 @@ Each title links to its notebook. Complete Level 1 before attempting the optiona
 
 GitHub displays the notebooks for reading. To execute code, open them in Google Colab or a local Jupyter environment.
 
-1. Read the notebook’s learning objectives, assigned reading, and setup instructions.
+1. Read the tutorial’s learning objectives, assigned reading, and setup instructions.
 2. Keep the notebook, data files, and `tutorial-icons` folder together. Preserve subfolders such as Tutorial 7’s `data/` directory.
 3. Work through the cells in order, stopping for **Manual Pauses**, workspace tasks, and **Human Checks**.
 4. Save your completed notebook and any output files needed later.
@@ -263,7 +263,7 @@ Download or clone the repository to preserve the notebook, data, and image folde
 
 ### Additional requirements
 
-- **Tutorial 0 Part 2:** The agent workflow uses Git, Python, and Codex in a terminal. Follow the notebook’s installation instructions and consult [OpenAI’s current Codex access guidance](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) for plan availability and limits. The notebook provides a manual ChatGPT workflow if Codex is unavailable.
+- **Tutorial 0 Part 2:** The agent workflow uses Git, Python, and Codex in a terminal. Follow the tutorial’s installation instructions and consult [OpenAI’s current Codex access guidance](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) for plan availability and limits. The tutorial provides a manual ChatGPT workflow if Codex is unavailable.
 - **Tutorial 13:** The supplied training workflow requires a CUDA-capable GPU and internet access to download the model and dataset. A CPU can support data inspection and small checks. In Colab, select a GPU runtime before the setup cell and verify that CUDA is available.
 
 ---
@@ -273,7 +273,7 @@ Download or clone the repository to preserve the notebook, data, and image folde
 Use each AI task to advance one part of the problem, then check the result before continuing.
 
 1. Complete the **Manual Pause** first.
-2. Copy the prompt from the notebook.
+2. Copy the prompt from the tutorial.
 3. Provide the relevant question, your own reasoning, and the evidence or constraints needed for the task.
 4. Read the explanation and code carefully.
 5. Paste the code into **Your Workspace**.
@@ -292,4 +292,4 @@ In course projects, recommendations about real-world use should address benefits
 - **Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani, and Jonathan Taylor.** [*An Introduction to Statistical Learning with Applications in Python*](https://www.statlearning.com/). Statistical learning concepts, methods, and Python applications. A free PDF is available from the authors’ website.
 - **Michael Kearns and Aaron Roth.** [*The Ethical Algorithm: The Science of Socially Aware Algorithm Design*](https://global.oup.com/academic/product/the-ethical-algorithm-9780190948207). Privacy, fairness, and the social consequences of algorithmic decisions.
 
-Each notebook’s **Assigned Reading** section identifies the required selections, optional readings, and material revisited from earlier tutorials.
+Each tutorial’s **Assigned Reading** section identifies the required selections, optional readings, and material revisited from earlier tutorials.
