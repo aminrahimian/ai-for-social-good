@@ -293,3 +293,13 @@ In course projects, recommendations about real-world use should address benefits
 - **Michael Kearns and Aaron Roth.** [*The Ethical Algorithm: The Science of Socially Aware Algorithm Design*](https://global.oup.com/academic/product/the-ethical-algorithm-9780190948207). Privacy, fairness, and the social consequences of algorithmic decisions.
 
 Each tutorial’s **Assigned Reading** section identifies the required selections, optional readings, and material revisited from earlier tutorials.
+
+## Additional reading
+
+- **Arvind Narayanan and Sayash Kapoor.** [*AI Snake Oil: What Artificial Intelligence Can Do, What It Can’t, and How to Tell the Difference*](https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil). How to evaluate claims made for AI systems, including tools that promise to predict who will succeed in a job.
+- **Anil Ananthaswamy.** [*Why Machines Learn: The Elegant Math Behind Modern AI*](https://www.penguinrandomhouse.com/books/677608/why-machines-learn-by-anil-ananthaswamy/). A mathematical companion to the tutorials on how geometry and optimization help machines learn from data.
+- **Matthew J. Salganik.** [*Bit by Bit: Social Research in the Digital Age*](https://www.bitbybitbook.com/). How to design studies of social behavior using digital data. The MusicLab experiment shows how displaying earlier listeners’ download counts can change which songs become popular.
+- **Brian Christian.** [*The Alignment Problem: Machine Learning and Human Values*](https://brianchristian.org/the-alignment-problem/). How training examples and rewards shape what a model learns, and why its behavior can diverge from what people intended.
+- **Omer Reingold.** [*Equal under the Algorithm: A People’s Guide to Fair Computation*](https://press.princeton.edu/books/hardcover/9780691272733/equal-under-the-algorithm). Fairness in prediction and in allocating scarce opportunities, such as medical internships, when people have different preferences (Princeton University Press, 2027).
+- **Virginia Eubanks.** [*Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor*](https://us.macmillan.com/books/9781250215789/automatinginequality/). How public agencies use automated systems and how families experience those decisions, including child-welfare screening in Allegheny County, Pennsylvania.
+- **Nick Bostrom.** [*Superintelligence: Paths, Dangers, Strategies*](https://global.oup.com/academic/product/superintelligence-9780198739838). A philosophical argument about the risks of future AI systems that might surpass human intelligence and the difficulty of retaining human control.
